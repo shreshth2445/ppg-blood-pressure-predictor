@@ -1,4 +1,4 @@
-# 🩺 Non-Invasive Blood Pressure Prediction using rPPG
+# 🩺 Non-Invasive Blood Sucrose Prediction using rPPG
 
 > Predicting blood pressure from fingertip video using remote photoplethysmography (rPPG) and machine learning — no hardware device required.
 
